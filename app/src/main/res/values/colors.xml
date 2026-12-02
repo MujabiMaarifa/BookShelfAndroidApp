@@ -2,4 +2,13 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Bookshelf Green Theme Colors -->
+    <color name="green_primary">#2E7D32</color>
+    <color name="green_primary_dark">#1B5E20</color>
+    <color name="green_accent">#4CAF50</color>
+    <color name="green_bg_light">#E8F5E9</color>
+    <color name="green_card_bg">#F1F8E9</color>
+    <color name="green_card_stroke">#A5D6A7</color>
+    <color name="green_text_dark">#1B4332</color>
 </resources>
